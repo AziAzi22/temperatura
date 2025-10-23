@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  margin-top: 250px !important;
+}
+output {
+  border: 1px solid #000000;
+  min-width: 185px;
+  max-width: 100px;
+  background-color: white;
+  text-align: center;
+}
+.btn-dark:hover {
+  background-color: white !important;
+}
+input {
+  text-align: center;
+}
